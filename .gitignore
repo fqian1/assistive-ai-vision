@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/logs/*.csv
+outputs/annotated_images/*
+!outputs/annotated_images/.gitkeep
+!outputs/logs/.gitkeep

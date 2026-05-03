@@ -1,0 +1,32 @@
+model:
+  yolo_weights: "yolo11n.pt"
+  confidence_threshold: 0.35
+
+runtime:
+  enable_speech: true
+  save_annotated_images: true
+  log_csv: true
+
+risk:
+  high_risk_threshold: 0.60
+  medium_risk_threshold: 0.35
+  object_weights:
+    person: 0.6
+    car: 1.0
+    bus: 1.0
+    truck: 1.0
+    motorcycle: 0.9
+    bicycle: 0.7
+    chair: 0.7
+    couch: 0.5
+    bench: 0.5
+    potted plant: 0.4
+    bottle: 0.3
+    cup: 0.3
+    backpack: 0.4
+    handbag: 0.4
+    suitcase: 0.5
+    traffic light: 0.8
+    stop sign: 0.9
+    door: 0.5
+    stairs: 1.0
